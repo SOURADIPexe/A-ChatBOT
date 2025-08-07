@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="avatar">
+                    <img src="/stpi_logo.png" alt="Company Logo">
+                </div>
+                <div>
+                    <h1 class="chatbot-name">STPI Virtual Assistant</h1>
+                    <p class="status">Software Technology Parks of India</p>
+                </div>
+            </div>
+            <button class="close-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </header>
+
+        <main class="message-list" id="message-list">
+            <% messages.forEach(message => { %>
+                <div class="message-row <%= message.sender === 'user' ? 'justify-end' : 'justify-start' %>">
+                    <div class="message <%= message.sender === 'user' ? 'user-message' : 'bot-message' %>">
+                        <p class="message-text"><%= message.text %></p>
+                    </div>
+                </div>
+            <% }); %>
+            <div id="messages-end"></div>
+        </main>
+
+        <footer class="chat-footer">
+            <div class="input-container">
+                <input type="text" id="message-input" placeholder="Type a message..." class="message-input">
+                <button id="send-button" class="send-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const messageList = document.getElementById('message-list');
+        const messageInput = document.getElementById('message-input');
+        const sendButton = document.getElementById('send-button');
+        const messagesEnd = document.getElementById('messages-end');
+
+        // Function to scroll to the latest message
+        const scrollToBottom = () => {
+            messagesEnd.scrollIntoView({ behavior: "smooth" });
+        };
+
+        // Function to add a new message to the UI (now only handles plain text)
+        const addMessage = (text, sender) => {
+            const messageRow = document.createElement('div');
+            messageRow.className = `message-row ${sender === 'user' ? 'justify-end' : 'justify-start'}`;
+
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender === 'user' ? 'user-message' : 'bot-message'}`;
+
+            const messageText = document.createElement('p');
+            messageText.className = 'message-text';
+            messageText.textContent = text; // Use textContent for plain text
+            messageDiv.appendChild(messageText);
+
+            messageRow.appendChild(messageDiv);
+            messageList.insertBefore(messageRow, messagesEnd);
+
+            scrollToBottom();
+        };
+
+        // Function to show typing indicator
+        const showTypingIndicator = () => {
+            const typingIndicator = document.createElement('div');
+            typingIndicator.id = 'typing-indicator';
+            typingIndicator.className = 'message-row justify-start';
+            typingIndicator.innerHTML = `
+                <div class="message bot-message">
+                    <div class="typing-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            `;
+            messageList.insertBefore(typingIndicator, messagesEnd);
+            scrollToBottom();
+        };
+
+        // Function to remove typing indicator
+        const removeTypingIndicator = () => {
+            const indicator = document.getElementById('typing-indicator');
+            if (indicator) {
+                indicator.remove();
+            }
+        };
+
+        // Function to handle sending a message
+        const handleSendMessage = async () => {
+            const text = messageInput.value.trim();
+            if (text === '') return;
+
+            addMessage(text, 'user');
+            messageInput.value = '';
+            showTypingIndicator();
+
+            try {
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message: text }),
+                });
+
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+
+                const data = await response.json();
+                const botResponse = data.reply;
+                
+                removeTypingIndicator();
+                addMessage(botResponse, 'bot');
+
+            } catch (error) {
+                console.error('Error fetching AI response:', error);
+                removeTypingIndicator();
+                addMessage("Sorry, I'm having trouble connecting. Please try again later.", 'bot');
+            }
+        };
+
+        // Event Listeners
+        sendButton.addEventListener('click', handleSendMessage);
+        messageInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                handleSendMessage();
+            }
+        });
+
+        // Initial scroll to bottom
+        scrollToBottom();
+    </script>
+</body>
+</html>

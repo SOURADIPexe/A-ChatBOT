@@ -1,0 +1,154 @@
+Q: What is STPI Guwahati?
+A: STPI-Guwahati is a centre of the Software Technology Parks of India (STPI), an autonomous society under the Ministry of Electronics and Information Technology, Government of India. Established in 2000, it promotes and boosts software exports from the Northeast region and acts as a single-window service provider for software exporters.
+
+Q: When was STPI Guwahati established?
+A: STPI Guwahati was established in 2000.
+
+Q: Which ministry does STPI come under?
+A: STPI comes under the Ministry of Electronics and Information Technology, Government of India.
+
+Objectives and Purpose
+Q: What are the main objectives of STPI Guwahati?
+A: The main objectives include:
+
+Implementing the Software Technology Park (STP) and Electronics Hardware Technology Park (EHTP) schemes
+
+Developing and managing infrastructure facilities
+
+Providing statutory and promotional services to the IT/ITeS industry
+
+Encouraging and nurturing the growth of IT/ITeS, including MSMEs and startups
+
+Offering technology assessment and project-management consultancy
+
+Q: What is the primary purpose of STPI Guwahati?
+A: The primary purpose is to promote software exports from the Northeast region while providing comprehensive support services to IT companies and startups.
+
+Services Offered
+Q: What services does STPI Guwahati provide?
+A: STPI Guwahati offers five main categories of services:
+
+Statutory Services – Administration of STP and EHTP schemes (100% export-oriented)
+
+Datacom Services – High-speed data communication via the SoftNET network
+
+Incubation Services – Plug-and-play offices, ready-to-use space, and centralized computing facilities
+
+Consultancy Services – Project-management and related consultancy
+
+Data Center Services – Data protection and business-continuity solutions
+
+Q: What are incubation services?
+A: Incubation services include:
+
+Plug-and-Play Offices with workstations, manager cabins, and conference rooms ready on day one
+
+Ready-to-Use IT Infrastructure with high-speed internet, secure networks, and reliable power backup
+
+Cost-Effective Operations that reduce initial capital requirements for startups
+
+24×7 Support including security, access control, and technical assistance
+
+Geographic Coverage
+Q: Which states does STPI Guwahati serve?
+A: STPI Guwahati's jurisdiction covers all eight Northeast states: Assam, Meghalaya, Nagaland, Manipur, Tripura, Arunachal Pradesh, Mizoram, and Sikkim.
+
+Q: Does STPI Guwahati have sub-centers?
+A: Yes, STPI Guwahati operates sub-centers in Agartala, Aizawl, Gangtok, Imphal, Shillong, and Kohima to serve the entire Northeast region.
+
+Contact Information
+Q: Where is STPI Guwahati located?
+A: Address: L.G.B.I. Airport, Borjhar, Guwahati – 781015, Assam
+
+Q: How can I contact STPI Guwahati?
+A: You can reach them through:
+
+Phone: 0361-2841269
+
+Fax: 0361-2842657
+
+Email: director.guwahati@stpi.in
+
+Q: What are the office hours?
+A: Office hours are 9:00 AM – 6:00 PM, Monday to Friday.
+
+Schemes and Programs
+Q: What is the STP Scheme?
+A: The Software Technology Park (STP) Scheme provides benefits for 100% export-oriented software units, offering statutory advantages and simplified procedures for import and export.
+
+Q: What is the EHTP Scheme?
+A: The Electronics Hardware Technology Park (EHTP) Scheme supports companies that develop and export electronics and hardware products.
+
+Q: What is the OctaNE initiative?
+A: OctaNE (Internetworked North East CoEs) is a network of eight Centres of Excellence (CoEs), each located in a state capital, focusing on domain-specific technologies like IoT in Agriculture, Gaming & Animation, Data Analytics & AI, and AR/VR.
+
+Q: What does the Guwahati CoE focus on?
+A: The Guwahati Centre of Excellence specifically focuses on IoT in Agriculture.
+
+Startup Support
+Q: How does STPI Guwahati support startups?
+A: STPI Guwahati supports startups through:
+
+Leading the OctaNE initiative with CoEs and Startup Innovation Zones (SIZs)
+
+Supporting product development in IoT, AI, AR/VR, gaming, and other emerging technologies
+
+Providing mentorship, seed-capital assistance, marketing help, and IP protection
+
+Q: What benefits do startups and IT companies receive?
+A: Benefits include:
+
+Incubation Facilities with cost-effective, fully equipped plug-and-play offices
+
+Statutory & Regulatory Support through single-window clearances
+
+Mentorship & Skill Development via access to industry experts and training programs
+
+Financial Assistance with seed funding up to ₹25 lakh through the Open Challenge Program
+
+Technology & Infrastructure Access to specialized labs
+
+Market & Networking Support for branding, IP protection, and investor connections
+
+Funding Programs
+Q: What is the Open Challenge Program (OCP)?
+A: The Open Challenge Program provides stage-wise seed funding:
+
+Proof of Concept: up to ₹5 lakh
+
+Prototype: up to ₹15 lakh
+
+Marketing: up to ₹5 lakh
+
+Q: What other funding support is available?
+A: Additional support includes:
+
+Mentorship Network with chief mentors and experts
+
+Investor Connect events where startups pitch to VCs and angel investors
+
+Training & Bootcamps (recent programs have onboarded 55 startups in Guwahati)
+
+Infrastructure and Facilities
+Q: What are Startup Innovation Zones (SIZs)?
+A: SIZs are designated spaces where students and professionals can experiment with emerging technologies, encouraging a culture of innovation and entrepreneurship.
+
+Q: What kind of labs and equipment are available?
+A: STPI provides:
+
+Domain-Specific Labs with advanced equipment for product development and testing
+
+Specialized labs for IoT, AR/VR, and other deep-tech domains
+
+Access to expensive, high-end equipment that would otherwise be unaffordable for startups
+
+Registration and Application
+Q: How can companies apply for STPI services?
+A: Companies need to follow a registration process that typically involves submitting an application with a business plan, financial statements, and other legal documents. Applications are reviewed by an advisory board that assesses project viability and potential.
+
+Q: What type of companies does STPI focus on?
+A: STPI prioritizes startups with innovative ideas that can be developed into products, rather than just service companies. The focus is on export-oriented IT businesses and technology-driven innovations.
+
+Overall Impact
+Q: What is the overall impact of STPI Guwahati?
+A: STPI Guwahati serves as a critical catalyst for software exports and IT ecosystem growth across the Northeast. By offering comprehensive infrastructure, funding, mentorship, and market access, it enables startups and SMEs to innovate, scale, and compete globally while promoting the region's technological development.
